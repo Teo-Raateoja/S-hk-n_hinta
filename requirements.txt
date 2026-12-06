@@ -1,0 +1,7 @@
+dagster
+dagster-webserver
+pandas
+plotly
+requests
+streamlit
+pytest

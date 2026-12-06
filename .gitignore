@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.dagster/
+data/*.sqlite
+data/*.db
+!data/.gitkeep
